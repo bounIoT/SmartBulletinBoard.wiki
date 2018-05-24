@@ -1,11 +1,18 @@
 
-# Description of the project
+# Smart Bulletin Board
 
-Describe your project here ...
+Our cloud service page is alive [here](https://hands-on-3.eu-gb.mybluemix.net/home)  
+
+Smart Bulletin Board is a connected bulletin board that will enable the students and the flier posters to interact with each other, enabling the customers to see the statistics about their advertisements and enabling students to apply for the job advertisements directly. Smart Bulletin Boards will be located in different building in campus and the advertisements will be seen according to where the boards are located in the campus based on the customers preferences.
 
 # Team Members
 
-Introduce yourself shortly... 
+* A. Emirhan Karagül
+* M. Hakan Kurtoğlu
+* Barın Özmen  
+Our group consists of one 3rd and two 4th grader Computer Engineers. 
+
+> Buraya foto gelebilir
 
 # Repository Structure 
 ### Please put the codes under the following folders. 
